@@ -62,7 +62,7 @@ public class AdvanceNoCheat extends JavaPlugin {
 		NAME = getDescription().getName();
 		FILEPATH = "plugins/" + NAME + "/";
 		SERVERVERSION = Bukkit.getServer().getClass().getPackage().getName().replace(".", ",").split(",")[3];
-		System.out.println("[" + NAME + "] Das plugin wird gestartet.");
+		System.out.println("[" + NAME + "] The Plugin is starting.");
 		/* Managers */
 		commandManager = new CommandManager();
 		moduleManager = new ModuleManager();
@@ -85,18 +85,18 @@ public class AdvanceNoCheat extends JavaPlugin {
 			database.openConnection();
 		}
 		userDatabase = new UserDatabase();
-		System.out.println("[" + NAME + "] Das plugin wurde gestartet.");
+		System.out.println("[" + NAME + "] The Plugin was started.");
 		/* Check for updates */
 		checkVersion = new Thread(new Runnable() {
 			
 			@Override
 			public void run() {
-				System.out.println("[" + NAME + "] Es wird nach Updates gesucht...");
+				System.out.println("[" + NAME + "] Search for updates...");
 				int newVersion = Integer.parseInt(NetworkUtils.readURL("https://raw.githubusercontent.com/CCBlueX/AdvanceNoCheat/master/files/update.txt"));
 				if(newVersion > PROTOCOLVERSION)
-					System.out.println("[" + NAME + "] Ein Update ist verfügbar.");
+					System.out.println("[" + NAME + "] A new update is avaible.");
 				else
-					System.out.println("[" + NAME + "] Du hast die aktuellste Version");
+					System.out.println("[" + NAME + "] You have the latest version.");
 			}
 		}, NAME + " - Update check");
 		checkVersion.start();
@@ -109,7 +109,7 @@ public class AdvanceNoCheat extends JavaPlugin {
 	@SuppressWarnings("deprecation")
 	@Override
 	public void onDisable() {
-		System.out.println("[" + NAME + "] Das plugin wird gestopt.");
+		System.out.println("[" + NAME + "] The plugin is stopping.");
 		if(checkVersion != null) {
 			checkVersion.stop();
 			checkVersion = null;
@@ -124,7 +124,7 @@ public class AdvanceNoCheat extends JavaPlugin {
 		database.closeConnection();
 		database = null;
 		userDatabase = null;
-		System.out.println("[" + NAME + "] Das plugin wurde gestopt.");
+		System.out.println("[" + NAME + "] The plugin was stopped.");
 		super.onDisable();
 	}
 }
