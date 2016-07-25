@@ -51,11 +51,14 @@ public class AntiNoFall extends Module {
 			this.fallingLoc.put(player.getName(), player.getLocation());
 		}
 		
-		Block block = player.getLocation().getBlock().getRelative(0, -1, 0);
+		Block block = player.getLocation().getBlock();
+		Block block2 = player.getLocation().getBlock().getRelative(0, -1, 0);
 		
-		if(block.getType() == Material.WEB || block.getType() == Material.SLIME_BLOCK || block.getType() == Material.WATER || block.getType() == Material.STATIONARY_WATER) {
+		if(cancel.contains(player.getName()))
+			cancel.remove(player.getName());
+		
+		if(block2.getType() == Material.WEB || block2.getType() == Material.SLIME_BLOCK || block.getType() == Material.WATER || block.getType() == Material.STATIONARY_WATER || block.getType() == Material.VINE || block.getType() == Material.LADDER)
 			cancel.add(player.getName());
-		}
 		
 		if(this.falling.containsKey(player.getName()) && player.isOnGround() && block.getType() != Material.AIR) {
 			Bukkit.getScheduler().runTaskLater(AdvanceNoCheat.advanceNoCheat, new Runnable() {
