@@ -70,7 +70,7 @@ public class ANCCommand implements CommandExecutor, Listener {
 										@SuppressWarnings("deprecation")
 										ItemStack darkGlass = new ItemStack(Material.STAINED_GLASS_PANE, 1, (short) 0, (byte) 15);
 										ItemMeta darkGlassMeta = darkGlass.getItemMeta();
-										darkGlassMeta.setDisplayName("§f");
+										darkGlassMeta.setDisplayName("ï¿½f");
 										darkGlass.setItemMeta(darkGlassMeta);
 										inventory.setItem(i, darkGlass);
 									}
@@ -80,7 +80,7 @@ public class ANCCommand implements CommandExecutor, Listener {
 							}else
 								sender.sendMessage(AdvanceNoCheat.PREFIX + messageConfiguration.getMessage("PlayerNotFound", new Format("{player}", args[1])));
 						}else
-							sender.sendMessage(AdvanceNoCheat.PREFIX + "/anc info <Spieler>");
+							sender.sendMessage(AdvanceNoCheat.PREFIX + "/anc info <player>");
 					}else
 						sender.sendMessage(AdvanceNoCheat.PREFIX + messageConfiguration.getMessage("YouMustBeAPlayer"));
 					return true;
@@ -138,13 +138,13 @@ public class ANCCommand implements CommandExecutor, Listener {
 			
 			ItemStack toggleButtonItemStack = new ItemStack(Material.STONE_BUTTON);
 			ItemMeta toggleButtonItemMeta = toggleButtonItemStack.getItemMeta();
-			toggleButtonItemMeta.setDisplayName((module.isToggled() ? "§a" : "§c") + "Toggle");
+			toggleButtonItemMeta.setDisplayName((module.isToggled() ? "ï¿½a" : "ï¿½c") + "Toggle");
 			toggleButtonItemStack.setItemMeta(toggleButtonItemMeta);
 			ModuleConfigurationMenu.setItem(2, toggleButtonItemStack);
 			
 			ItemStack backButtonItemStack = new ItemStack(Material.SLIME_BALL);
 			ItemMeta backButtonItemMeta = backButtonItemStack.getItemMeta();
-			backButtonItemMeta.setDisplayName("§cBack");
+			backButtonItemMeta.setDisplayName("ï¿½cBack");
 			backButtonItemStack.setItemMeta(backButtonItemMeta);
 			ModuleConfigurationMenu.setItem(4, backButtonItemStack);
 			
@@ -153,7 +153,7 @@ public class ANCCommand implements CommandExecutor, Listener {
 					@SuppressWarnings("deprecation")
 					ItemStack darkGlass = new ItemStack(Material.STAINED_GLASS_PANE, 1, (short) 0, (byte) 15);
 					ItemMeta darkGlassMeta = darkGlass.getItemMeta();
-					darkGlassMeta.setDisplayName("§f");
+					darkGlassMeta.setDisplayName("ï¿½f");
 					darkGlass.setItemMeta(darkGlassMeta);
 					ModuleConfigurationMenu.setItem(i, darkGlass);
 				}
@@ -181,7 +181,7 @@ public class ANCCommand implements CommandExecutor, Listener {
 				configuration.getConfiguration().set("modules." + module.getName() + ".toggled", !module.isToggled());
 				configuration.save();
 				ItemMeta itemMeta = clickedItem.getItemMeta();
-				itemMeta.setDisplayName((module.isToggled() ? "§a" : "§c") + "Toggle");
+				itemMeta.setDisplayName((module.isToggled() ? "ï¿½a" : "ï¿½c") + "Toggle");
 				clickedItem.setItemMeta(itemMeta);
 				inventory.setItem(e.getSlot(), clickedItem);
 			}
@@ -206,7 +206,7 @@ public class ANCCommand implements CommandExecutor, Listener {
 				@SuppressWarnings("deprecation")
 				ItemStack darkGlass = new ItemStack(Material.STAINED_GLASS_PANE, 1, (short) 0, (byte) 15);
 				ItemMeta darkGlassMeta = darkGlass.getItemMeta();
-				darkGlassMeta.setDisplayName("§f");
+				darkGlassMeta.setDisplayName("ï¿½f");
 				darkGlass.setItemMeta(darkGlassMeta);
 				inventory.setItem(i, darkGlass);
 			}

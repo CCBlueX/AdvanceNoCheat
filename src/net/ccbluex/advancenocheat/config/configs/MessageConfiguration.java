@@ -32,15 +32,15 @@ public class MessageConfiguration extends ANCConfiguration {
 	private void init() {
 		FileConfiguration configuration = getConfiguration();
 		configuration.addDefault("Prefix", "&7[&cANC&7] &c");
-		configuration.addDefault("NoPermissions", "Du hast keine berechtigung diesen Befehl auszuführen.");
-		configuration.addDefault("StartReloadingConfigs", "Die Konfigurationen werden neu geladen... Bitte warten.");
-		configuration.addDefault("StopReloadingConfigs", "Die Konfigurationen wurden erfolgreich neugeladen.");
-		configuration.addDefault("YouMustBeAPlayer", "Du musst ein Spieler sein.");
-		configuration.addDefault("PlayerNotFound", "Der Spieler mit dem Namen {player} wurde nicht gefunden.");
-		configuration.addDefault("OpenMenu", "Das Menü wurde erfolgreich geöffnet.");
-		configuration.addDefault("AdsNotAllowed", "Werbung ist nicht erlaubt. Bitte unterlasse das.");
-		configuration.addDefault("Playerstriedmakeadvertising", "Spieler {player} hat versucht Werbung zu machen.");
-		configuration.addDefault("DetectMessage", "Erkannt: Spieler: {player} | Modul: {module} | Hack: {hack} | " + "Leben: {health} | Auf dem Boden: {onground}");
+		configuration.addDefault("NoPermissions", "You don't have permmission to execute this command.");
+		configuration.addDefault("StartReloadingConfigs", "Reloading configurations... Please wait.");
+		configuration.addDefault("StopReloadingConfigs", "Successfully reloaded configurations.");
+		configuration.addDefault("YouMustBeAPlayer", "You have to be a player.");
+		configuration.addDefault("PlayerNotFound", "Player {player} not found.");
+		configuration.addDefault("OpenMenu", "Successfully opened menu");
+		configuration.addDefault("AdsNotAllowed", "Advertising is forbidden. Please stop.");
+		configuration.addDefault("Playerstriedmakeadvertising", "Player {player} tried advertising.");
+		configuration.addDefault("DetectMessage", "Detected: Player: {player} | Module: {module} | Hack: {hack} | " + "Health: {health} | Onground: {onground}");
 		configuration.options().copyDefaults(true);
 		save();
 	}

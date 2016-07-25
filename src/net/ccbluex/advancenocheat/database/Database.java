@@ -24,13 +24,13 @@ public abstract class Database {
 		try{
 			if(this.connection == null)
 				return false;
-			System.out.println(AdvanceNoCheat.PREFIX + "Die Datenbank wird geschlossen.");
+			System.out.println(AdvanceNoCheat.PREFIX + "Closing database.");
 			connection.close();
-			System.out.println(AdvanceNoCheat.PREFIX + "Die Datenbank wurde erfolgreich geschlossen.");
+			System.out.println(AdvanceNoCheat.PREFIX + "Database successfully closed.");
 			return true;
 		}catch(SQLException e) {
 			e.printStackTrace();
-			System.out.println(AdvanceNoCheat.PREFIX + "Die Datenbank konnte nicht geschlossen werden.");
+			System.out.println(AdvanceNoCheat.PREFIX + "Closing database failed.");
 		}
 		return false;
 	}

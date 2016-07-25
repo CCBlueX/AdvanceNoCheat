@@ -37,7 +37,7 @@ public class AntiKillAura extends Module {
 		super("AntiKillAura", "KillAura");
 		if(!AdvanceNoCheat.SERVERVERSION.contains("v1_8_R3")) {
 			setWorking(false);
-			System.err.println("[ANC] AntiKillaura can't load because you dont use Spigot/CraftBukkit v1_8_R3");
+			System.err.println("[ANC] AntiKillaura couldn't be loaded since you are not using Spigot/CraftBukkit v1_8_R3");
 		}
 	}
 
@@ -57,7 +57,7 @@ public class AntiKillAura extends Module {
 			
 			if(damager.isBlocking()) {
 				entityDamageByEntityEvent.setCancelled(true);
-				PlayerUtils.detect(damager, AntiKillAura.this, new Information("The player hitting a entity with a blocked sword"));
+				PlayerUtils.detect(damager, AntiKillAura.this, new Information("The player is hitting an entity with a blocked sword"));
 			}
 			
 			final NPC npc = new NPC("", getNPCLocation(damager), damager);
@@ -121,7 +121,7 @@ public class AntiKillAura extends Module {
 						NPC npc = npcs.get(player.getName());
 						if(npc.getEntityID() == id) {
 							npc.animation(1);
-							PlayerUtils.detect(player, AntiKillAura.this, new Information("The player hitting the AntiKillAuraNPC"));
+							PlayerUtils.detect(player, AntiKillAura.this, new Information("The player is hitting the AntiKillAuraNPC"));
 							Counter counter = counters.get(player.getName());
 							if(counter == null)
 								counter = new Counter();

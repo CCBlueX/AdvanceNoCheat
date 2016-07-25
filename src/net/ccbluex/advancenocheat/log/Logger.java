@@ -81,7 +81,7 @@ public class Logger implements Listener {
 				fileWriter.close();
 			}catch(IOException e) {
 				e.printStackTrace();
-				System.err.println(AdvanceNoCheat.PREFIX + "Es konnt nicht in die Log datei geschrieben werden.");
+				System.err.println(AdvanceNoCheat.PREFIX + "Creating log file failed.");
 			}
 		}
 	}

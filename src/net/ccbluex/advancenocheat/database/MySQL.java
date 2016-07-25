@@ -40,16 +40,16 @@ public class MySQL extends Database {
 	@Override
 	public void openConnection() {
 		try{
-			System.out.println(AdvanceNoCheat.PREFIX + "Es wird eine Verbindung zur MySQL Datenbank aufgebaut.");
+			System.out.println(AdvanceNoCheat.PREFIX + "Connecting to MySQL database...");
 			Class.forName("com.mysql.jdbc.Driver");
 			connection = DriverManager.getConnection("jdbc:mysql://" + HOST + "/" + DATABASE, USERNAME, PASSWORD);
-			System.out.println(AdvanceNoCheat.PREFIX + "Die Verbindung zur MySQL Datenbank wurde erfolgreich hergestellt.");
+			System.out.println(AdvanceNoCheat.PREFIX + "Connected to MySQL databse.");
 		}catch(SQLException sqlException) {
 			sqlException.printStackTrace();
-			System.err.println(AdvanceNoCheat.PREFIX + "Die Verbindung zur MySQL Datenbank konnte nicht hergestellt werden. Prüfen sie ihre Einstellung oder Internet verbindung.");
+			System.err.println(AdvanceNoCheat.PREFIX + "Connection failed. Check your configuration and internet connection.");
 		}catch(ClassNotFoundException classNotFoundException) {
 			classNotFoundException.printStackTrace();
-			System.err.println(AdvanceNoCheat.PREFIX + "Die Verbindung zur MySQL Datenbank konnte nicht hergestellt werden.");
+			System.err.println(AdvanceNoCheat.PREFIX + "Can't connect to MySQL database.");
 		}
 	}
 }

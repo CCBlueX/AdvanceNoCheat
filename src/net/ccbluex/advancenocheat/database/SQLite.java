@@ -39,7 +39,7 @@ public class SQLite extends Database {
 				try{
 					file.createNewFile();
 				}catch(IOException e) {
-					System.err.println(AdvanceNoCheat.PREFIX + "Die SQLite Datenbank konnte nicht erstellt werden.");
+					System.err.println(AdvanceNoCheat.PREFIX + "Creating SQLite database failed.");
 				}
 			}
 			
@@ -47,10 +47,10 @@ public class SQLite extends Database {
 			this.connection = DriverManager.getConnection("jdbc:sqlite:" + databaseLocation);
 		}catch(SQLException sqlException) {
 			sqlException.printStackTrace();
-			System.err.println(AdvanceNoCheat.PREFIX + "Die SQLite Datenbank konnte nicht geladen werden.");
+			System.err.println(AdvanceNoCheat.PREFIX + "Loading SQLite databse failed.");
 		}catch(ClassNotFoundException classNotFoundException) {
 			classNotFoundException.printStackTrace();
-			System.err.println(AdvanceNoCheat.PREFIX + "Die SQLite Datenbank konnte nicht geladen werden.");
+			System.err.println(AdvanceNoCheat.PREFIX + "Loading SQLite database failed.");
 		}
 	}
 }
