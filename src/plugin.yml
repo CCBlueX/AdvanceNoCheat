@@ -1,0 +1,8 @@
+name: 'AdvanceNoCheat'
+version: 1.1
+depend: [PacketListenerApi]
+
+main: net.ccbluex.advancenocheat.AdvanceNoCheat
+commands:
+  advancenocheat:
+    aliases: [anc]
