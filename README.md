@@ -39,4 +39,4 @@ Now you found one!
 ## ![](https://raw.githubusercontent.com/CCBlueX/AdvanceNoCheat/master/files/images/important.png)
 - Install [PacketListenerAPI](PacketListenerAPI)
 
-[PacketListenerAPI]: https://github.com/CCBlueX/AdvanceNoCheat
+[PacketListenerAPI]: https://www.spigotmc.org/resources/api-packetlistenerapi-1-7-1-8-1-9-1-10.2930/
