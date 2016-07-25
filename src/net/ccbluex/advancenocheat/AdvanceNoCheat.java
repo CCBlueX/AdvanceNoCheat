@@ -32,7 +32,7 @@ public class AdvanceNoCheat extends JavaPlugin {
 	public static String PREFIX;
 	public static String FILEPATH;
 	public static String SERVERVERSION;
-	public static int PROTOCOLVERSION = 2;
+	public static int PROTOCOLVERSION = 3;
 	
 	public CommandManager commandManager;
 	public ModuleManager moduleManager;
