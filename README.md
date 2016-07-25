@@ -30,6 +30,8 @@ Now you found one!
 
 - /anc
 
+## ![](https://raw.githubusercontent.com/CCBlueX/AdvanceNoCheat/master/files/images/permissions.png)
+
 - ANC.admin | Give your all Plugin permissions
 - ANC.bypass.<modulename> | Bypass the module
 - ANC.ANCCommand | Permissions to use the ANC Command
