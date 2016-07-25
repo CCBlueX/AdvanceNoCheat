@@ -3,8 +3,11 @@
  */
 package net.ccbluex.advancenocheat.module.modules;
 
+import java.util.ArrayList;
 import java.util.HashMap;
+import java.util.List;
 
+import org.bukkit.Bukkit;
 import org.bukkit.GameMode;
 import org.bukkit.Material;
 import org.bukkit.block.Block;
@@ -27,6 +30,7 @@ import net.ccbluex.advancenocheat.utils.PlayerUtils;
 public class AntiFastLadder extends Module {
 	
 	private HashMap<String, Counter> counters = new HashMap<>();
+	private List<String> onGround = new ArrayList<>();
 
 	/**
 	 * 
@@ -35,9 +39,10 @@ public class AntiFastLadder extends Module {
 		super("AntiFastLadder", "FastLadder");
 	}
 	
+	@SuppressWarnings("deprecation")
 	@EventHandler
 	public void onMove(PlayerMoveEvent e) {
-		Player player = e.getPlayer();
+		final Player player = e.getPlayer();
 		
 		if(!isToggled())
 			return;
@@ -45,10 +50,23 @@ public class AntiFastLadder extends Module {
 		if(isAllowed(player))
 			return;
 		
+		if(player.isOnGround()) {
+			if(!onGround.contains(player.getName())) {
+				onGround.add(player.getName());
+				Bukkit.getScheduler().runTaskLater(AdvanceNoCheat.advanceNoCheat, new Runnable() {
+					
+					@Override
+					public void run() {
+						onGround.remove(player.getName());
+					}
+				}, 40);
+			}
+		}
+		
 		Block block = player.getLocation().getBlock();
 		if(block.getType() == Material.LADDER || block.getType() == Material.VINE) {
 			double motion = e.getTo().getY() - e.getFrom().getY();
-			if((player.getGameMode() == GameMode.SURVIVAL || player.getGameMode() == GameMode.ADVENTURE) && motion > AdvanceNoCheat.advanceNoCheat.settingsConfiguration.getConfiguration().getDouble("modules." + getName() + ".maxClimbSpeed")) {
+			if(!player.isFlying() && !onGround.contains(player.getName()) && motion > AdvanceNoCheat.advanceNoCheat.settingsConfiguration.getConfiguration().getDouble("modules." + getName() + ".maxClimbSpeed")) {
 				e.setCancelled(true);
 				PlayerUtils.detect(player, this, new Information("ClimbSpeed: " + motion));
 				
