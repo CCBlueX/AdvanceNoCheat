@@ -92,7 +92,7 @@ public class AdvanceNoCheat extends JavaPlugin {
 			@Override
 			public void run() {
 				System.out.println("[" + NAME + "] Es wird nach Updates gesucht...");
-				int newVersion = Integer.parseInt(NetworkUtils.readURL("https://raw.githubusercontent.com/CCBlueX/FileCloud/master/AdvanceNoCheat/update.txt"));
+				int newVersion = Integer.parseInt(NetworkUtils.readURL("https://raw.githubusercontent.com/CCBlueX/AdvanceNoCheat/master/files/update.txt"));
 				if(newVersion > PROTOCOLVERSION)
 					System.out.println("[" + NAME + "] Ein Update ist verfügbar.");
 				else
