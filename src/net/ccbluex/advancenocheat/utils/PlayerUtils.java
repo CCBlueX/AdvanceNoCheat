@@ -34,7 +34,7 @@ public class PlayerUtils implements Listener {
 	 * @param module
 	 */
 	public static void kick(Player player, Module module) {
-		player.kickPlayer(AdvanceNoCheat.PREFIX + "\nHACK DETECTED\nï¿½7HACKï¿½c: " + module.getHack());
+		player.kickPlayer(AdvanceNoCheat.PREFIX + "\nHACK DETECTED\n§7HACK§c: " + module.getHack());
 		Bukkit.getPluginManager().callEvent(new ANCDetectEvent(player, module));
 		Bukkit.getPluginManager().callEvent(new ANCKickEvent(player, module));
 	}
