@@ -1,17 +1,23 @@
-# ![](https://raw.githubusercontent.com/CCBlueX/AdvanceNoCheat/master/files/images/AdvanceNoCheat%20Banner.png)
+> [!NOTE]
+> **Historical Archive** — Unmaintained early CCBlueX project preserved for historical reference.
+>
+> Before republishing, author details, package names, and local or personal files were cleaned up (changing commit hashes). Aside from that cleanup, the recovered source is kept as-is.
 
-Do you need an Anti-Cheat?
+# ![AdvanceNoCheat](files/images/AdvanceNoCheat%20Banner.png)
+
+Do you need an Anti-Cheat?<br>
 Now you found one!
 
-## ![](https://raw.githubusercontent.com/CCBlueX/AdvanceNoCheat/master/files/images/features.png)
+## ![Features](files/images/features.png)
 
 - MySQL/SQLite
 - User interfaces
-- Editable Module values
+- Editable module values
 - Editable messages
 
-#### Blocked Hacks:
-- Killaura (1.8.8)
+#### Blocked hacks
+
+- KillAura (1.8.8)
 - Reach
 - Fly
 - MultiAura
@@ -26,17 +32,16 @@ Now you found one!
 - AutoClicker
 - LiquidWalk
 
-## ![](https://raw.githubusercontent.com/CCBlueX/AdvanceNoCheat/master/files/images/commands.png)
+## ![Commands](files/images/commands.png)
 
-- /anc
+- `/anc`
 
-## ![](https://raw.githubusercontent.com/CCBlueX/AdvanceNoCheat/master/files/images/permissions.png)
+## ![Permissions](files/images/permissions.png)
 
-- ANC.admin | Give your all Plugin permissions
-- ANC.bypass.<modulename> | Bypass the module
-- ANC.ANCCommand | Permissions to use the ANC Command
+- `ANC.admin` grants all plugin permissions.
+- `ANC.bypass.<modulename>` bypasses a module.
+- `ANC.anccommand` allows the player to use `/anc`.
 
-## ![](https://raw.githubusercontent.com/CCBlueX/AdvanceNoCheat/master/files/images/important.png)
-- Install [PacketListenerAPI](PacketListenerAPI)
+## ![Important](files/images/important.png)
 
-[PacketListenerAPI]: https://www.spigotmc.org/resources/api-packetlistenerapi-1-7-1-8-1-9-1-10.2930/
+- Requires [PacketListenerAPI](https://github.com/InventivetalentDev/PacketListenerAPI/tree/v3.4.4).
